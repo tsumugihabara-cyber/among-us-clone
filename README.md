@@ -80,8 +80,8 @@ Contains files to manage the game state, like player updates and game room updat
 ### Installation
 1. Clone the repository:
 ```bash
-git clone https://github.com/arizkhalid/among-us.git
-cd among-us
+git clone https://github.com/arizkhalid/among-us-clone.git
+cd among-us-clone
 ```
 
 2. Install frontend dependencies:
