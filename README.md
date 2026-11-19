@@ -80,7 +80,7 @@ Contains files to manage the game state, like player updates and game room updat
 ### Installation
 1. Clone the repository:
 ```bash
-git clone https://github.com/i250882-os/among-us.git
+git clone https://github.com/arizkhalid/among-us.git
 cd among-us
 ```
 
