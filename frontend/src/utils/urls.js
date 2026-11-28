@@ -1,4 +1,4 @@
-const BACKEND_URL = 'https://onrender.com';
+const BACKEND_URL = 'https://among-us-r18-gniyorugame.onrender.com/';
 
 export function getBackendBase() {
   return BACKEND_URL;
