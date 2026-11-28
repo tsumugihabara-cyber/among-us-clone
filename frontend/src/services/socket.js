@@ -41,6 +41,7 @@ export const socketService = {
   off: (event, callback) => {
     socket.off(event, callback);
   },
+  getSocket: () => socket,
   getId: () => socket.id,
   isConnected: () => socket.connected,
 };
