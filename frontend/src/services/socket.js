@@ -2,7 +2,7 @@ import { io } from "socket.io-client";
 import { getSocketUrl } from '../utils/urls.js';
 
 // undefined → connect to page origin (Vite proxies /socket.io in dev)
-const SOCKET_URL = 'https://among-us-r18-gniyorugame.onrender.com/';
+const SOCKET_URL = 'https://among-us-r18-gniyorugame.onrender.com';
 
 const socket = io(SOCKET_URL, {
     autoConnect: false,
