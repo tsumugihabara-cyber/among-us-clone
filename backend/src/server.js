@@ -54,7 +54,7 @@ app.use(express.json());
 app.use(express.static(frontendDistPath));
 app.use('/', apiRouter);
 
-app.get('*', (req, res, next) => {
+app.get(/(.*)/, (req, res, next) => {
   if (req.path.startsWith('/socket.io')) return next();
   res.sendFile(path.join(frontendDistPath, 'index.html'));
 });
