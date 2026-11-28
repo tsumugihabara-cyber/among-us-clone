@@ -7,3 +7,8 @@ export function getBackendBase() {
 export function getSocketUrl() {
   return BACKEND_URL;
 }
+
+export function apiUrl(path) {
+  const cleanPath = path.startsWith('/') ? path : `/${path}`;
+  return `${BACKEND_URL}${cleanPath}`;
+}
