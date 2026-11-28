@@ -58,9 +58,6 @@ app.get('/{*splat}', (req, res, next) => {
   if (req.path.startsWith('/socket.io')) return next();
   res.sendFile(path.join(frontendDistPath, 'index.html'));
 });
-  if (req.path.startsWith('/socket.io')) return next();
-  res.sendFile(path.join(frontendDistPath, 'index.html'));
-});
 
 const server = http.createServer(app);
 
