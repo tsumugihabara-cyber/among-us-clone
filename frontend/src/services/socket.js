@@ -45,5 +45,7 @@ export const socketService = {
   getId: () => socket.id,
   isConnected: () => socket.connected,
 };
+socket.getSocket = () => socket;
+export default socket;
 
 export default socket;
